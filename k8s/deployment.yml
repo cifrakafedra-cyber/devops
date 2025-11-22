@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: my-app-container
-        image: YOUR_DOCKERHUB_USERNAME/my-app:latest  # Будет заменен автоматически
+        image: testuser/my-app:v1.0.0
         ports:
         - containerPort: 80
         resources:
