@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: my-app-container
-        image: testuser/my-app:v1.0.0
+        image: YOUR_DOCKERHUB_USERNAME/my-app:latest  # Будет заменен автоматически
         ports:
         - containerPort: 80
         resources:
@@ -30,7 +30,7 @@ spec:
           httpGet:
             path: /
             port: 80
-          initialDelaySeconds: 5
+          initialDelaySeconds: 10
           periodSeconds: 10
         readinessProbe:
           httpGet:
